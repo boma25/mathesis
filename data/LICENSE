@@ -1,0 +1,11 @@
+data/catalog.json is derived from the free-programming-books list
+(https://github.com/EbookFoundation/free-programming-books) by the Free Ebook
+Foundation and contributors, licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Changes: the list's markdown is parsed into structured JSON (titles, links,
+authors, formats, licenses, topics, languages) and links known to be broken or
+removed on request are left out.
+
+This file's contents are not covered by the MIT license of the source code.
+The linked books belong to their respective authors and publishers.

@@ -1,17 +1,24 @@
 {
-  "name": "booklib",
+  "name": "mathesis",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "catalog": "node scripts/build-catalog.mjs"
   },
   "dependencies": {
+    "aws4fetch": "^1.0.20",
+    "epubjs": "^0.3.93",
+    "idb-keyval": "^6.3.0",
+    "minisearch": "^7.2.0",
     "next": "16.5.1",
+    "pdfjs-dist": "^6.5.438",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "undici": "^8.14.1"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
